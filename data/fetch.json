@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-28T15:28Z",
- "checked": "2026-11-28",
+ "as_of": "2026-11-30T19:06Z",
+ "checked": "2026-11-30",
  "account": {
   "login": "shaurya416",
   "user_id": 298017155
@@ -8,11 +8,11 @@
  "exclusion_applied": true,
  "counts": {
   "issues_total": 237,
-  "issues_open": 191,
-  "issues_closed": 46,
+  "issues_open": 190,
+  "issues_closed": 47,
   "prs_total": 32,
   "prs_merged": 4,
-  "prs_open": 24,
-  "prs_closed_unmerged": 4
+  "prs_open": 23,
+  "prs_closed_unmerged": 5
  }
 }

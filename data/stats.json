@@ -1,25 +1,25 @@
 {
- "as_of": "2026-11-28T15:28Z",
+ "as_of": "2026-11-30T19:06Z",
  "account": {
   "login": "shaurya416",
   "user_id": 298017155
  },
  "queries": {
   "issues_total": 237,
-  "issues_open": 191,
-  "issues_closed": 46,
+  "issues_open": 190,
+  "issues_closed": 47,
   "prs_total": 32,
   "prs_merged": 4,
-  "prs_open": 24,
-  "prs_closed_unmerged": 4
+  "prs_open": 23,
+  "prs_closed_unmerged": 5
  },
  "exclusion_applied": true,
  "issues": {
   "total": 237,
-  "open": 191,
-  "closed": 46,
+  "open": 190,
+  "closed": 47,
   "closed_completed": 39,
-  "closed_not_planned": 7,
+  "closed_not_planned": 8,
   "distinct_repos": 228,
   "distinct_owner_accounts": 190,
   "max_issues_in_one_repo": 2,
@@ -40,11 +40,11 @@
    "2026-09-30": 38,
    "2026-10-01": 5
   },
-  "with_comments": 68
+  "with_comments": 70
  },
  "outcomes": {
-  "open": 191,
-  "closed": 46,
+  "open": 190,
+  "closed": 47,
   "fixed_by_merged_pr_from_someone_else": 33,
   "fixed_by_his_own_merged_pr": 4,
   "closed_completed_without_a_fix_merged": 2,
@@ -52,10 +52,11 @@
    "open-compass/VLMEvalKit#1705",
    "rafaelpadilla/review_object_detection_metrics#156"
   ],
-  "closed_not_planned": 7,
+  "closed_not_planned": 8,
   "not_planned": [
    "IBM/unitxt#1980",
    "InternLM/InternLM#859",
+   "LiveBench/LiveBench#553",
    "QwenLM/Qwen#2350",
    "huggingface/open-r1#732",
    "langchain-ai/langchain#40805",
@@ -75,11 +76,12 @@
   "in_own_repo": 0,
   "own_repos": [],
   "merged": 4,
-  "open": 24,
-  "closed_unmerged": 4,
+  "open": 23,
+  "closed_unmerged": 5,
   "distinct_upstream_repos": 32,
   "first_pr_created_at_upstream": "2026-09-24T08:37:19Z",
   "closed_unmerged_detail": [
+   "LiveBench/LiveBench#554",
    "ferro-labs/ai-gateway#448",
    "huggingface/open-r1#734",
    "open-compass/VLMEvalKit#1707",
