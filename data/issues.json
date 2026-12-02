@@ -1721,7 +1721,7 @@
   "state_reason": null,
   "created_at": "2026-09-25T15:28:41Z",
   "closed_at": null,
-  "comments": 0,
+  "comments": 1,
   "url": "https://github.com/whylabs/whylogs/issues/1609",
   "merged_prs": null
  },

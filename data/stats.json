@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T19:06Z",
+ "as_of": "2026-12-02T02:19Z",
  "account": {
   "login": "shaurya416",
   "user_id": 298017155
@@ -8,9 +8,9 @@
   "issues_total": 237,
   "issues_open": 190,
   "issues_closed": 47,
-  "prs_total": 32,
+  "prs_total": 33,
   "prs_merged": 4,
-  "prs_open": 23,
+  "prs_open": 24,
   "prs_closed_unmerged": 5
  },
  "exclusion_applied": true,
@@ -40,7 +40,7 @@
    "2026-09-30": 38,
    "2026-10-01": 5
   },
-  "with_comments": 70
+  "with_comments": 71
  },
  "outcomes": {
   "open": 190,
@@ -71,14 +71,14 @@
   "max": 1434.5
  },
  "prs": {
-  "total": 32,
-  "upstream": 32,
+  "total": 33,
+  "upstream": 33,
   "in_own_repo": 0,
   "own_repos": [],
   "merged": 4,
-  "open": 23,
+  "open": 24,
   "closed_unmerged": 5,
-  "distinct_upstream_repos": 32,
+  "distinct_upstream_repos": 33,
   "first_pr_created_at_upstream": "2026-09-24T08:37:19Z",
   "closed_unmerged_detail": [
    "LiveBench/LiveBench#554",
