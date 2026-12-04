@@ -1704,13 +1704,13 @@
   "owner": "NannyML",
   "number": 454,
   "title": "Chi2Statistic.alert() ignores its `value` argument and reports the previous chunk's p-value verdict for chunks whose column is entirely missing",
-  "state": "open",
-  "state_reason": null,
+  "state": "closed",
+  "state_reason": "completed",
   "created_at": "2026-09-25T15:53:25Z",
-  "closed_at": null,
+  "closed_at": "2026-12-04T08:51:32Z",
   "comments": 1,
   "url": "https://github.com/NannyML/nannyml/issues/454",
-  "merged_prs": null
+  "merged_prs": []
  },
  {
   "repo": "whylabs/whylogs",
