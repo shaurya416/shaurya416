@@ -2559,13 +2559,13 @@
   "owner": "crewAIInc",
   "number": 7739,
   "title": "ExperimentRunner._assert_scores only checks the intersection of expected/actual dict keys, so a multi-metric expected_score passes even when other metrics silently produced no score",
-  "state": "open",
-  "state_reason": null,
+  "state": "closed",
+  "state_reason": "not_planned",
   "created_at": "2026-09-23T23:58:16Z",
-  "closed_at": null,
-  "comments": 10,
+  "closed_at": "2026-12-08T12:24:23Z",
+  "comments": 11,
   "url": "https://github.com/crewAIInc/crewAI/issues/7739",
-  "merged_prs": null
+  "merged_prs": []
  },
  {
   "repo": "evidentlyai/evidently",
