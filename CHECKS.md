@@ -8,8 +8,8 @@ Figures the prose quotes from elsewhere are listed after the table, with their s
 | where | what | value as shown | field |
 |:--|:--|:--|:--|
 | filed panel | issues filed | 237 | `issues.total` |
-| filed panel | issues fixed | 37 | `outcomes.fixed_by_merged_pr_from_someone_else + outcomes.fixed_by_his_own_merged_pr` |
-| filed panel | window | 2026-09-23/2026-12-08 | `issues.first_created_at, as_of` |
+| filed panel | issues fixed | 38 | `outcomes.fixed_by_merged_pr_from_someone_else + outcomes.fixed_by_his_own_merged_pr` |
+| filed panel | window | 2026-09-23/2026-12-09 | `issues.first_created_at, as_of` |
 | filed panel | filed, week of 09-21 | week of 09-21 179 | `issues.daily_utc, summed per week` |
 | filed panel | filed, week of 09-28 | week of 09-28 58 | `issues.daily_utc, summed per week` |
 | filed panel | filed, week of 10-05 | week of 10-05 0 | `issues.daily_utc, summed per week` |
@@ -32,19 +32,20 @@ Figures the prose quotes from elsewhere are listed after the table, with their s
 | filed panel | fixed, week of 11-09 (squares) | week of 11-09 3 | `fixes_by_others[].merged_at, prs.merged_list[].merged_at` |
 | filed panel | fixed, week of 11-16 (squares) | week of 11-16 1 | `fixes_by_others[].merged_at, prs.merged_list[].merged_at` |
 | filed panel | fixed, week of 11-23 (squares) | week of 11-23 1 | `fixes_by_others[].merged_at, prs.merged_list[].merged_at` |
+| filed panel | fixed, week of 12-07 (squares) | week of 12-07 1 | `fixes_by_others[].merged_at, prs.merged_list[].merged_at` |
 | outcome panel | fixed, of total | of 237 fixed | `issues.total` |
-| outcome panel | others | 33 | `outcomes.fixed_by_merged_pr_from_someone_else` |
-| outcome panel | others, share | 13.9% | `outcomes.fixed_by_merged_pr_from_someone_else / issues.total` |
+| outcome panel | others | 34 | `outcomes.fixed_by_merged_pr_from_someone_else` |
+| outcome panel | others, share | 14.3% | `outcomes.fixed_by_merged_pr_from_someone_else / issues.total` |
 | outcome panel | own | 4 | `outcomes.fixed_by_his_own_merged_pr` |
 | outcome panel | own, share | 1.7% | `outcomes.fixed_by_his_own_merged_pr / issues.total` |
-| outcome panel | nofix | 12 | `outcomes.closed_not_planned + outcomes.closed_completed_without_a_fix_merged` |
-| outcome panel | nofix, share | 5.1% | `(outcomes.closed_not_planned + outcomes.closed_completed_without_a_fix_merged) / issues.total` |
-| outcome panel | open | 188 | `outcomes.open` |
-| outcome panel | open, share | 79.3% | `outcomes.open / issues.total` |
-| outcome panel | hours, n | 33 | `fix_lag_hours_filed_to_merge.n` |
+| outcome panel | nofix | 13 | `outcomes.closed_not_planned + outcomes.closed_completed_without_a_fix_merged` |
+| outcome panel | nofix, share | 5.5% | `(outcomes.closed_not_planned + outcomes.closed_completed_without_a_fix_merged) / issues.total` |
+| outcome panel | open | 186 | `outcomes.open` |
+| outcome panel | open, share | 78.5% | `outcomes.open / issues.total` |
+| outcome panel | hours, n | 34 | `fix_lag_hours_filed_to_merge.n` |
 | outcome panel | hours, min | 4.7 | `fix_lag_hours_filed_to_merge.min` |
-| outcome panel | hours, median | 296.2 | `fix_lag_hours_filed_to_merge.median` |
-| outcome panel | hours, max | 1434.5 | `fix_lag_hours_filed_to_merge.max` |
+| outcome panel | hours, median | 306.2 | `fix_lag_hours_filed_to_merge.median` |
+| outcome panel | hours, max | 1666.2 | `fix_lag_hours_filed_to_merge.max` |
 | areas panel | repositories | 228 | `issues.distinct_repos` |
 | areas panel | areas | 16 areas | `len(ecosystems)` |
 | areas panel | eval harnesses &amp; benchmarks | eval harnesses &amp; benchmarks 42 | `ecosystems[0].issues` |
@@ -88,8 +89,8 @@ Figures the prose quotes from elsewhere are listed after the table, with their s
 | README defect table | row 7, fix | \#2444 | `fixes_by_others[].pr` |
 | README defect table | row 8, report | \#3221 | `notes.json: rows[7].issue` |
 | README defect table | row 8, fix | \#3223 | `fixes_by_others[].pr` |
-| README fixes table | summary, pull requests | 36 merged pull requests | `len(fixes_by_others) + merged_list entries that close an issue` |
-| README fixes table | summary, issues | closed 37 of | `outcomes.fixed_by_merged_pr_from_someone_else + outcomes.fixed_by_his_own_merged_pr` |
+| README fixes table | summary, pull requests | 37 merged pull requests | `len(fixes_by_others) + merged_list entries that close an issue` |
+| README fixes table | summary, issues | closed 38 of | `outcomes.fixed_by_merged_pr_from_someone_else + outcomes.fixed_by_his_own_merged_pr` |
 | README fixes table | zjunlp/EasyEdit\#717, merged | 09-24 | `fixes_by_others[].merged_at` |
 | README fixes table | zjunlp/EasyEdit\#717, hours | 4.7 | `fixes_by_others[].hours_issue_filed_to_merge` |
 | README fixes table | PrairieLearn/PrairieLearn\#15854, merged | 09-25 | `fixes_by_others[].merged_at` |
@@ -162,25 +163,27 @@ Figures the prose quotes from elsewhere are listed after the table, with their s
 | README fixes table | ServiceNow/BrowserGym\#414, hours | 1316.0 | `fixes_by_others[].hours_issue_filed_to_merge` |
 | README fixes table | Lightning-AI/torchmetrics\#3517, merged | 11-24 | `fixes_by_others[].merged_at` |
 | README fixes table | Lightning-AI/torchmetrics\#3517, hours | 1434.5 | `fixes_by_others[].hours_issue_filed_to_merge` |
+| README fixes table | Yuliang-Liu/MultimodalOCR\#106, merged | 12-09 | `fixes_by_others[].merged_at` |
+| README fixes table | Yuliang-Liu/MultimodalOCR\#106, hours | 1666.2 | `fixes_by_others[].hours_issue_filed_to_merge` |
 | README method | issues total | 237 | `queries.issues_total` |
-| README method | issues open | 188 | `queries.issues_open` |
-| README method | issues closed | 49 | `queries.issues_closed` |
+| README method | issues open | 186 | `queries.issues_open` |
+| README method | issues closed | 51 | `queries.issues_closed` |
 | README method | prs total | 33 | `queries.prs_total` |
 | README method | prs merged | 4 | `queries.prs_merged` |
-| README method | prs open | 24 | `queries.prs_open` |
-| README method | prs closed unmerged | 5 | `queries.prs_closed_unmerged` |
+| README method | prs open | 23 | `queries.prs_open` |
+| README method | prs closed unmerged | 6 | `queries.prs_closed_unmerged` |
 | README method | PRs to other people's repositories | 33 to other | `prs.upstream` |
-| README method | closed issues traced | all 49 closed | `issues.closed` |
-| README method | fixed | 37 fixed | `outcomes.fixed_by_merged_pr_from_someone_else + outcomes.fixed_by_his_own_merged_pr` |
-| README method | closed without a merged pull request | 12 closed without | `outcomes.closed_not_planned + outcomes.closed_completed_without_a_fix_merged` |
-| README method | pull requests by others | 32 pull requests | `fixes_by_others_summary.prs` |
-| README method | people | 30 people | `fixes_by_others_summary.distinct_pr_authors` |
+| README method | closed issues traced | all 51 closed | `issues.closed` |
+| README method | fixed | 38 fixed | `outcomes.fixed_by_merged_pr_from_someone_else + outcomes.fixed_by_his_own_merged_pr` |
+| README method | closed without a merged pull request | 13 closed without | `outcomes.closed_not_planned + outcomes.closed_completed_without_a_fix_merged` |
+| README method | pull requests by others | 33 pull requests | `fixes_by_others_summary.prs` |
+| README method | people | 31 people | `fixes_by_others_summary.distinct_pr_authors` |
 | README method | repositories put in areas | 228 repositories | `issues.distinct_repos` |
 | README method | areas | 16 areas | `len(ecosystems)` |
 | README side quest | panels in the fold | three more panels | `len(PANELS) - 1` |
 | README defect table | fixes in the table, lead sentence | eight of the fixes | `len(notes.json rows)` |
 | README side quest | lines in the example grader | two-line grader | `len(probe.json source)` |
-| README method and footer | as of | 2026-12-08 18:18 utc | `as_of (from fetch.json)` |
+| README method and footer | as of | 2026-12-09 20:52 utc | `as_of (from fetch.json)` |
 | header | class year | '27 | `WHO.year` |
 | header | stops (desc) | eight stops | `len(HEADER_STOPS)` |
 | quantum card | E\[BC\]² at 1,024 shots, a lower bound on mean fidelity | 0.9239 | `fidelity_floor(1024) = (√(K/s)·Σ pmf(k;s,1/K)√k)², K=256` |
@@ -208,20 +211,20 @@ Figures the prose quotes from elsewhere are listed after the table, with their s
 | side-quest stat tiles, all three widths | issues filed | 237 issues filed | `issues.total` |
 | side-quest stat tiles, all three widths | repositories | 228 repos | `issues.distinct_repos` |
 | side-quest stat tiles, all three widths | areas | 16 areas | `len(ecosystems)` |
-| side-quest stat tiles, all three widths | fixed | 37 fixed | `fixed (others + own)` |
-| side-quest stat tiles, all three widths | fixed by others, by me | 33 by others, 4 by me | `outcomes.fixed_by_merged_pr_from_someone_else, outcomes.fixed_by_his_own_merged_pr` |
-| side-quest stat tiles, all three widths | median hours to a fix | median 296.2 hours | `fix_lag_hours_filed_to_merge.median` |
-| side-quest stat tiles, all three widths | fixes by others with hours | 33 fixes by others | `fix_lag_hours_filed_to_merge.n` |
+| side-quest stat tiles, all three widths | fixed | 38 fixed | `fixed (others + own)` |
+| side-quest stat tiles, all three widths | fixed by others, by me | 34 by others, 4 by me | `outcomes.fixed_by_merged_pr_from_someone_else, outcomes.fixed_by_his_own_merged_pr` |
+| side-quest stat tiles, all three widths | median hours to a fix | median 306.2 hours | `fix_lag_hours_filed_to_merge.median` |
+| side-quest stat tiles, all three widths | fixes by others with hours | 34 fixes by others | `fix_lag_hours_filed_to_merge.n` |
 | side-quest stat tiles, all three widths | PRs upstream | 33 pull requests to other | `prs.upstream` |
-| side-quest stat tiles, all three widths | PRs merged, open | 4 merged, 24 open | `queries.prs_merged, queries.prs_open` |
+| side-quest stat tiles, all three widths | PRs merged, open | 4 merged, 23 open | `queries.prs_merged, queries.prs_open` |
 | divider | dots (desc) | 237 dots | `issues.total` |
-| divider | lit (desc) | the 37 fixed | `fixed (others + own)` |
+| divider | lit (desc) | the 38 fixed | `fixed (others + own)` |
 | constellation, all three widths | stars | 237 | `issues.total` |
-| constellation, all three widths | lit | fixed by a merged PR: 37 | `fixed (others + own)` |
-| constellation, all three widths | fixed by others | fixed by others 33 | `outcomes.fixed_by_merged_pr_from_someone_else` |
+| constellation, all three widths | lit | fixed by a merged PR: 38 | `fixed (others + own)` |
+| constellation, all three widths | fixed by others | fixed by others 34 | `outcomes.fixed_by_merged_pr_from_someone_else` |
 | constellation, all three widths | fixed by me | fixed by me 4 | `outcomes.fixed_by_his_own_merged_pr` |
-| constellation, all three widths | closed, no fix | closed, no fix 12 | `outcomes.closed_not_planned + outcomes.closed_completed_without_a_fix_merged` |
-| constellation, all three widths | open | open 188 | `outcomes.open` |
+| constellation, all three widths | closed, no fix | closed, no fix 13 | `outcomes.closed_not_planned + outcomes.closed_completed_without_a_fix_merged` |
+| constellation, all three widths | open | open 186 | `outcomes.open` |
 | constellation, all three widths | repositories | 228 repositories | `issues.distinct_repos` |
 | constellation, all three widths | areas | 16 areas | `len(ecosystems)` |
 | constellation, all three widths | eval harnesses | eval harnesses 42 | `ecosystems[0].issues` |
@@ -241,8 +244,8 @@ Figures the prose quotes from elsewhere are listed after the table, with their s
 | constellation, all three widths | speech &amp; audio | speech &amp; audio 3 | `ecosystems[14].issues` |
 | constellation, all three widths | other | other 1 | `ecosystems[15].issues` |
 | analyzer, all three widths | filed | 237 filed | `issues.total` |
-| analyzer, all three widths | fixed | 37 fixed | `fixed (others + own)` |
-| analyzer, all three widths | median wait | median 296.2 h | `fix_lag_hours_filed_to_merge.median, re-derived from created_at to merged_at` |
+| analyzer, all three widths | fixed | 38 fixed | `fixed (others + own)` |
+| analyzer, all three widths | median wait | median 306.2 h | `fix_lag_hours_filed_to_merge.median, re-derived from created_at to merged_at` |
 | analyzer, all three widths | promptfoo\#11041 (desc) | promptfoo\#11041 360.5 h | `issues.json created_at to the fix's merged_at; equals the fixes table` |
 | analyzer, all three widths | giskard-oss\#2840 (desc) | giskard-oss\#2840 834.5 h | `issues.json created_at to the fix's merged_at; equals the fixes table` |
 | analyzer, all three widths | evalscope\#1774 (desc) | evalscope\#1774 115.0 h | `issues.json created_at to the fix's merged_at; equals the fixes table` |
@@ -280,6 +283,7 @@ Figures the prose quotes from elsewhere are listed after the table, with their s
 | analyzer, all three widths | tslearn\#740 (desc) | tslearn\#740 1029.0 h | `issues.json created_at to the fix's merged_at; equals the fixes table` |
 | analyzer, all three widths | statsforecast\#1247 (desc) | statsforecast\#1247 27.9 h | `issues.json created_at to the fix's merged_at; equals the fixes table` |
 | analyzer, all three widths | rouge\#77 (desc) | rouge\#77 780.9 h | `issues.json created_at to the fix's merged_at; equals the fixes table` |
+| analyzer, all three widths | MultimodalOCR\#102 (desc) | MultimodalOCR\#102 1666.2 h | `issues.json created_at to the fix's merged_at; equals the fixes table` |
 | analyzer (desc) | filed, week of 09-21 | week of 09-21 179 | `issues.daily_utc, summed per week` |
 | analyzer (desc) | filed, week of 09-28 | week of 09-28 58 | `issues.daily_utc, summed per week` |
 | analyzer (desc) | filed, week of 10-05 | week of 10-05 0 | `issues.daily_utc, summed per week` |
@@ -292,7 +296,7 @@ Figures the prose quotes from elsewhere are listed after the table, with their s
 | analyzer (desc) | filed, week of 11-23 | week of 11-23 0 | `issues.daily_utc, summed per week` |
 | analyzer (desc) | filed, week of 11-30 | week of 11-30 0 | `issues.daily_utc, summed per week` |
 | analyzer (desc) | filed, week of 12-07 | week of 12-07 0 | `issues.daily_utc, summed per week` |
-| analyzer, all three widths | as of | 12-08 18:18 | `as_of` |
+| analyzer, all three widths | as of | 12-09 20:52 | `as_of` |
 
 ## quoted, not computed
 
@@ -334,4 +338,4 @@ Every figure printed in profile-3d-contrib/3d-light.svg, in the order the file h
 | 322 | GitHub's public profile calendar, via yoshi389111/github-profile-3d-contrib v0.9.3 |
 | 0 | GitHub's public profile calendar, via yoshi389111/github-profile-3d-contrib v0.9.3 |
 | 1 | GitHub's public profile calendar, via yoshi389111/github-profile-3d-contrib v0.9.3 |
-| 2025-12-07 / 2026-12-08 | GitHub's public profile calendar, via yoshi389111/github-profile-3d-contrib v0.9.3 |
+| 2025-12-07 / 2026-12-09 | GitHub's public profile calendar, via yoshi389111/github-profile-3d-contrib v0.9.3 |
