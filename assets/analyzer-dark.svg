@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 934" width="830" height="934" role="img" aria-labelledby="t d">
 <title id="t">report to fix, as a logic analyzer</title>
-<desc id="d">Report to fix, drawn as a logic analyzer. Top channel: one edge per issue filed, 237 in all; filed per week: week of 09-21 179, week of 09-28 58, week of 10-05 0, week of 10-12 0, week of 10-19 0, week of 10-26 0, week of 11-02 0, week of 11-09 0, week of 11-16 0, week of 11-23 0, week of 11-30 0, week of 12-07 0. Below, one channel per fixed issue (38), high from the report until the merged pull request that closed it: promptfoo#11041 360.5 h, giskard-oss#2840 834.5 h, evalscope#1774 115.0 h, lmms-eval#1546 235.1 h, BrowserGym#404 1316.0 h, OSWorld#597 614.5 h, kaggle-benchmarks#217 187.5 h, Curator#2443 316.2 h, opik#8519 157.7 h, trl#7364 296.2 h, data-juicer#1077 101.5 h, EasyEdit#716 4.7 h, open-instruct#1915 1081.9 h, PrairieLearn#15852 26.8 h, otter-grader#1020 31.1 h, AReaL#1757 56.7 h, trulens#2823 109.5 h, agenta#7149 316.2 h, AutoRAG#1707 86.7 h, torchmetrics#3516 1434.5 h, detoxify#135 1046.7 h, LettuceDetect#117 1076.3 h, agentic_security#350 541.1 h, ai-gateway#447 532.8 h, verifywise#4783 776.5 h, evalscope#1783 16.6 h, MAPIE#993 236.8 h, mlxtend#1202 30.8 h, shapash#777 245.8 h, pyod#760 1087.7 h, darts#3221 241.4 h, utilsforecast#285 105.9 h, aeon#3880 341.9 h, ir_measures#83 2.5 h, tslearn#740 1029.0 h, statsforecast#1247 27.9 h, rouge#77 780.9 h, MultimodalOCR#102 1666.2 h. Four are mine: data-juicer#1077 101.5 h, open-instruct#1915 1081.9 h, otter-grader#1020 31.1 h, ir_measures#83 2.5 h. Median wait for fixes by others: 306.2 h. As of 12-09 20:52 utc.</desc>
+<desc id="d">Report to fix, drawn as a logic analyzer. Top channel: one edge per issue filed, 237 in all; filed per week: week of 09-21 179, week of 09-28 58, week of 10-05 0, week of 10-12 0, week of 10-19 0, week of 10-26 0, week of 11-02 0, week of 11-09 0, week of 11-16 0, week of 11-23 0, week of 11-30 0, week of 12-07 0. Below, one channel per fixed issue (38), high from the report until the merged pull request that closed it: promptfoo#11041 360.5 h, giskard-oss#2840 834.5 h, evalscope#1774 115.0 h, lmms-eval#1546 235.1 h, BrowserGym#404 1316.0 h, OSWorld#597 614.5 h, kaggle-benchmarks#217 187.5 h, Curator#2443 316.2 h, opik#8519 157.7 h, trl#7364 296.2 h, data-juicer#1077 101.5 h, EasyEdit#716 4.7 h, open-instruct#1915 1081.9 h, PrairieLearn#15852 26.8 h, otter-grader#1020 31.1 h, AReaL#1757 56.7 h, trulens#2823 109.5 h, agenta#7149 316.2 h, AutoRAG#1707 86.7 h, torchmetrics#3516 1434.5 h, detoxify#135 1046.7 h, LettuceDetect#117 1076.3 h, agentic_security#350 541.1 h, ai-gateway#447 532.8 h, verifywise#4783 776.5 h, evalscope#1783 16.6 h, MAPIE#993 236.8 h, mlxtend#1202 30.8 h, shapash#777 245.8 h, pyod#760 1087.7 h, darts#3221 241.4 h, utilsforecast#285 105.9 h, aeon#3880 341.9 h, ir_measures#83 2.5 h, tslearn#740 1029.0 h, statsforecast#1247 27.9 h, rouge#77 780.9 h, MultimodalOCR#102 1666.2 h. Four are mine: data-juicer#1077 101.5 h, open-instruct#1915 1081.9 h, otter-grader#1020 31.1 h, ir_measures#83 2.5 h. Median wait for fixes by others: 306.2 h. As of 12-10 22:35 utc.</desc>
 <style>text{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;font-size:12px;fill:#f0f6fc}.m{fill:#9198a1}.a{fill:#3987e5}.b{font-size:26px}.e{text-anchor:end}.c{text-anchor:middle}.w{fill:#db6d28}.nm{font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;font-weight:700}.s13{font-size:13px}.s14{font-size:14px}.s16{font-size:16px}.s22{font-size:22px}.s30{font-size:30px}.s40{font-size:40px}.s52{font-size:52px}.hl{stroke:#0d1117;stroke-width:4px;stroke-linejoin:round;paint-order:stroke}.sw{transform-origin:746px 0;transform:scaleX(0);animation:shrink 4.2s linear .3s both}@keyframes shrink{from{transform:scaleX(1)}to{transform:scaleX(0)}}.cu{transform:translateX(536px);opacity:0;animation:sweep 4.2s linear .3s both}@keyframes sweep{from{transform:translateX(0);opacity:1}98%{opacity:1}to{transform:translateX(536px);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <rect x=".5" y=".5" width="829" height="933" rx="8" fill="#0d1117" stroke="#3d444d"/>
 <text class="s16" x="20" y="30">report → fix</text>
@@ -10,88 +10,88 @@
 <circle cx="710.72" cy="50" r="3.6" fill="none" stroke="#f0f6fc" stroke-width="1.4"/>
 <text class="m e" x="694.72" y="54">fixed by someone else</text>
 <path d="M514.48 50h16" stroke="#3987e5" stroke-width="1.6"/>
-<path d="M211.08 102V88M211.08 102V88M211.08 102V88M211.08 102V88M211.08 102V88M213.45 102V88M213.62 102V88M213.65 102V88M213.69 102V88M213.83 102V88M213.97 102V88M213.98 102V88M214.07 102V88M214.07 102V88M214.07 102V88M214.07 102V88M214.17 102V88M214.17 102V88M214.91 102V88M214.91 102V88M215.04 102V88M215.04 102V88M215.25 102V88M215.25 102V88M215.25 102V88M215.46 102V88M215.46 102V88M215.56 102V88M215.56 102V88M215.56 102V88M215.63 102V88M215.63 102V88M215.71 102V88M215.71 102V88M215.71 102V88M215.71 102V88M215.75 102V88M215.75 102V88M215.75 102V88M215.75 102V88M215.81 102V88M215.81 102V88M215.81 102V88M215.86 102V88M215.86 102V88M215.86 102V88M215.86 102V88M216.57 102V88M216.57 102V88M216.57 102V88M216.71 102V88M216.71 102V88M216.79 102V88M216.79 102V88M216.86 102V88M216.86 102V88M216.86 102V88M216.95 102V88M216.95 102V88M216.95 102V88M217.13 102V88M217.13 102V88M217.13 102V88M217.2 102V88M217.2 102V88M217.2 102V88M217.29 102V88M217.29 102V88M217.73 102V88M217.73 102V88M217.73 102V88M217.73 102V88M217.82 102V88M217.82 102V88M217.82 102V88M217.82 102V88M218.14 102V88M218.14 102V88M218.14 102V88M218.58 102V88M218.58 102V88M218.58 102V88M218.58 102V88M219.28 102V88M219.28 102V88M219.28 102V88M219.28 102V88M219.31 102V88M219.31 102V88M219.31 102V88M219.31 102V88M220.7 102V88M220.7 102V88M220.7 102V88M220.9 102V88M220.9 102V88M220.9 102V88M220.9 102V88M221.78 102V88M221.78 102V88M221.78 102V88M224.13 102V88M224.13 102V88M224.13 102V88M226.75 102V88M226.75 102V88M226.75 102V88M226.85 102V88M226.85 102V88M226.85 102V88M226.94 102V88M226.94 102V88M227.05 102V88M227.05 102V88M228.17 102V88M228.17 102V88M228.18 102V88M228.29 102V88M228.46 102V88M228.46 102V88M228.57 102V88M228.57 102V88M228.57 102V88M228.65 102V88M228.65 102V88M228.74 102V88M228.83 102V88M228.83 102V88M228.83 102V88M228.83 102V88M229.49 102V88M230.18 102V88M230.18 102V88M230.33 102V88M230.41 102V88M230.58 102V88M230.66 102V88M230.66 102V88M230.66 102V88M230.8 102V88M230.8 102V88M230.87 102V88M230.96 102V88M231.12 102V88M231.12 102V88M231.12 102V88M231.12 102V88M231.23 102V88M231.32 102V88M231.32 102V88M231.32 102V88M231.41 102V88M231.41 102V88M231.52 102V88M231.52 102V88M231.52 102V88M231.61 102V88M231.61 102V88M231.61 102V88M231.7 102V88M231.7 102V88M231.7 102V88M231.78 102V88M231.78 102V88M231.89 102V88M231.89 102V88M232.07 102V88M232.07 102V88M232.07 102V88M232.23 102V88M232.34 102V88M232.34 102V88M234.11 102V88M234.11 102V88M234.11 102V88M242.34 102V88M242.38 102V88M242.38 102V88M242.39 102V88M246.98 102V88M246.98 102V88M246.98 102V88M246.98 102V88M247.79 102V88M247.79 102V88M247.79 102V88M247.79 102V88M248.22 102V88M248.22 102V88M248.22 102V88M248.22 102V88M248.73 102V88M248.74 102V88M248.74 102V88M263.68 102V88M263.68 102V88M263.68 102V88M263.71 102V88M263.71 102V88M263.72 102V88M263.72 102V88M263.8 102V88M263.8 102V88M263.8 102V88M263.88 102V88M263.94 102V88M263.94 102V88M263.94 102V88M263.94 102V88M264.05 102V88M264.05 102V88M264.06 102V88M264.06 102V88M264.15 102V88M264.15 102V88M264.16 102V88M264.16 102V88M264.22 102V88M264.22 102V88M264.22 102V88M264.32 102V88M264.32 102V88M264.32 102V88M264.32 102V88M264.32 102V88M264.32 102V88M264.41 102V88M264.41 102V88M264.41 102V88M264.49 102V88M264.49 102V88M264.5 102V88M265.23 102V88M265.23 102V88M265.23 102V88M265.35 102V88M265.35 102V88" stroke="#7d8590" stroke-width="1"/>
+<path d="M211.07 102V88M211.07 102V88M211.07 102V88M211.07 102V88M211.07 102V88M213.4 102V88M213.57 102V88M213.61 102V88M213.64 102V88M213.78 102V88M213.92 102V88M213.93 102V88M214.02 102V88M214.02 102V88M214.02 102V88M214.02 102V88M214.12 102V88M214.12 102V88M214.85 102V88M214.85 102V88M214.97 102V88M214.97 102V88M215.19 102V88M215.19 102V88M215.19 102V88M215.39 102V88M215.39 102V88M215.49 102V88M215.49 102V88M215.49 102V88M215.55 102V88M215.55 102V88M215.64 102V88M215.64 102V88M215.64 102V88M215.64 102V88M215.68 102V88M215.68 102V88M215.68 102V88M215.68 102V88M215.74 102V88M215.74 102V88M215.74 102V88M215.79 102V88M215.79 102V88M215.79 102V88M215.79 102V88M216.49 102V88M216.49 102V88M216.49 102V88M216.63 102V88M216.63 102V88M216.7 102V88M216.7 102V88M216.78 102V88M216.78 102V88M216.78 102V88M216.86 102V88M216.86 102V88M216.86 102V88M217.04 102V88M217.04 102V88M217.04 102V88M217.1 102V88M217.1 102V88M217.1 102V88M217.19 102V88M217.19 102V88M217.63 102V88M217.63 102V88M217.63 102V88M217.63 102V88M217.72 102V88M217.72 102V88M217.72 102V88M217.72 102V88M218.04 102V88M218.04 102V88M218.04 102V88M218.47 102V88M218.47 102V88M218.47 102V88M218.47 102V88M219.16 102V88M219.16 102V88M219.16 102V88M219.16 102V88M219.19 102V88M219.19 102V88M219.19 102V88M219.19 102V88M220.57 102V88M220.57 102V88M220.57 102V88M220.76 102V88M220.76 102V88M220.76 102V88M220.76 102V88M221.63 102V88M221.63 102V88M221.63 102V88M223.95 102V88M223.95 102V88M223.95 102V88M226.54 102V88M226.54 102V88M226.54 102V88M226.63 102V88M226.63 102V88M226.63 102V88M226.72 102V88M226.72 102V88M226.83 102V88M226.84 102V88M227.94 102V88M227.94 102V88M227.95 102V88M228.06 102V88M228.23 102V88M228.23 102V88M228.33 102V88M228.33 102V88M228.33 102V88M228.42 102V88M228.42 102V88M228.5 102V88M228.59 102V88M228.59 102V88M228.59 102V88M228.59 102V88M229.24 102V88M229.93 102V88M229.93 102V88M230.07 102V88M230.15 102V88M230.32 102V88M230.4 102V88M230.4 102V88M230.4 102V88M230.54 102V88M230.54 102V88M230.61 102V88M230.69 102V88M230.85 102V88M230.85 102V88M230.85 102V88M230.85 102V88M230.96 102V88M231.05 102V88M231.05 102V88M231.05 102V88M231.14 102V88M231.14 102V88M231.25 102V88M231.25 102V88M231.25 102V88M231.34 102V88M231.34 102V88M231.34 102V88M231.42 102V88M231.42 102V88M231.42 102V88M231.51 102V88M231.51 102V88M231.61 102V88M231.61 102V88M231.79 102V88M231.79 102V88M231.79 102V88M231.95 102V88M232.06 102V88M232.06 102V88M233.81 102V88M233.81 102V88M233.81 102V88M241.93 102V88M241.97 102V88M241.97 102V88M241.98 102V88M246.51 102V88M246.51 102V88M246.51 102V88M246.51 102V88M247.31 102V88M247.31 102V88M247.31 102V88M247.31 102V88M247.73 102V88M247.73 102V88M247.73 102V88M247.73 102V88M248.24 102V88M248.25 102V88M248.25 102V88M263 102V88M263 102V88M263 102V88M263.03 102V88M263.03 102V88M263.04 102V88M263.04 102V88M263.12 102V88M263.12 102V88M263.12 102V88M263.2 102V88M263.25 102V88M263.25 102V88M263.25 102V88M263.26 102V88M263.37 102V88M263.37 102V88M263.37 102V88M263.37 102V88M263.46 102V88M263.46 102V88M263.48 102V88M263.48 102V88M263.53 102V88M263.53 102V88M263.54 102V88M263.63 102V88M263.63 102V88M263.63 102V88M263.64 102V88M263.64 102V88M263.64 102V88M263.72 102V88M263.72 102V88M263.72 102V88M263.8 102V88M263.8 102V88M263.81 102V88M264.53 102V88M264.53 102V88M264.53 102V88M264.65 102V88M264.65 102V88" stroke="#7d8590" stroke-width="1"/>
 <path d="M210 102.5H746" stroke="#3d444d"/>
-<path d="M210 121H213.45V110H316.66V121H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="316.66" cy="121" r="2.4" fill="#3987e5"/>
-<path d="M210 141H213.98V130H452.92V141H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="452.92" cy="141" r="2.4" fill="#3987e5"/>
-<path d="M210 161H214.17V150H247.1V161H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="247.1" cy="161" r="2.4" fill="#3987e5"/>
-<path d="M210 181H215.46V170H282.77V181H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="282.77" cy="181" r="2.4" fill="#3987e5"/>
-<path d="M210 201H215.63V190H592.43V201H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="592.43" cy="201" r="2.4" fill="#3987e5"/>
-<path d="M210 221H215.71V210H391.66V221H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="391.66" cy="221" r="2.4" fill="#3987e5"/>
-<path d="M210 241H215.86V230H269.55V241H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="269.55" cy="241" r="2.4" fill="#3987e5"/>
-<path d="M210 261H216.57V250H307.1V261H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="307.1" cy="261" r="2.4" fill="#3987e5"/>
-<path d="M210 281H216.79V270H261.96V281H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="261.96" cy="281" r="2.4" fill="#3987e5"/>
-<path d="M210 301H216.95V290H301.77V301H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="301.77" cy="301" r="2.4" fill="#3987e5"/>
-<path d="M210 321H217.82V310H246.89V321H746" stroke="#f0f6fc" stroke-width="1.6" fill="none"/>
-<circle cx="246.89" cy="321" r="3.6" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.4"/>
-<path d="M210 341H217.82V330H219.17V341H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="219.17" cy="341" r="2.4" fill="#3987e5"/>
-<path d="M210 361H217.82V350H527.6V361H746" stroke="#f0f6fc" stroke-width="1.6" fill="none"/>
-<circle cx="527.6" cy="361" r="3.6" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.4"/>
-<path d="M210 381H220.7V370H228.38V381H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="228.38" cy="381" r="2.4" fill="#3987e5"/>
-<path d="M210 401H220.9V390H229.8V401H746" stroke="#f0f6fc" stroke-width="1.6" fill="none"/>
-<circle cx="229.8" cy="401" r="3.6" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.4"/>
-<path d="M210 421H221.78V410H238.01V421H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="238.01" cy="421" r="2.4" fill="#3987e5"/>
-<path d="M210 441H228.46V430H259.82V441H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="259.82" cy="441" r="2.4" fill="#3987e5"/>
-<path d="M210 461H228.57V450H319.12V461H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="319.12" cy="461" r="2.4" fill="#3987e5"/>
-<path d="M210 481H228.57V470H253.4V481H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="253.4" cy="481" r="2.4" fill="#3987e5"/>
-<path d="M210 501H229.49V490H640.21V501H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="640.21" cy="501" r="2.4" fill="#3987e5"/>
-<path d="M210 521H230.66V510H530.35V521H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="530.35" cy="521" r="2.4" fill="#3987e5"/>
-<path d="M210 541H231.23V530H539.39V541H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="539.39" cy="541" r="2.4" fill="#3987e5"/>
-<path d="M210 561H231.52V550H386.45V561H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="386.45" cy="561" r="2.4" fill="#3987e5"/>
-<path d="M210 581H231.7V570H384.25V581H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="384.25" cy="581" r="2.4" fill="#3987e5"/>
-<path d="M210 601H231.89V590H454.22V601H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="454.22" cy="601" r="2.4" fill="#3987e5"/>
-<path d="M210 621H242.34V610H247.1V621H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="247.1" cy="621" r="2.4" fill="#3987e5"/>
-<path d="M210 641H242.39V630H310.19V641H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="310.19" cy="641" r="2.4" fill="#3987e5"/>
-<path d="M210 661H246.98V650H255.78V661H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="255.78" cy="661" r="2.4" fill="#3987e5"/>
-<path d="M210 681H246.98V670H317.35V681H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="317.35" cy="681" r="2.4" fill="#3987e5"/>
-<path d="M210 701H247.79V690H559.23V701H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="559.23" cy="701" r="2.4" fill="#3987e5"/>
-<path d="M210 721H248.22V710H317.33V721H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="317.33" cy="721" r="2.4" fill="#3987e5"/>
-<path d="M210 741H248.22V730H278.53V741H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="278.53" cy="741" r="2.4" fill="#3987e5"/>
-<path d="M210 761H248.74V750H346.63V761H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="346.63" cy="761" r="2.4" fill="#3987e5"/>
-<path d="M210 781H263.68V770H264.4V781H746" stroke="#f0f6fc" stroke-width="1.6" fill="none"/>
-<circle cx="264.4" cy="781" r="3.6" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.4"/>
-<path d="M210 801H263.71V790H558.33V801H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="558.33" cy="801" r="2.4" fill="#3987e5"/>
-<path d="M210 821H263.71V810H271.69V821H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="271.69" cy="821" r="2.4" fill="#3987e5"/>
-<path d="M210 841H263.8V830H487.38V841H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="487.38" cy="841" r="2.4" fill="#3987e5"/>
-<path d="M210 861H264.15V850H741.22V861H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
-<circle cx="741.22" cy="861" r="2.4" fill="#3987e5"/>
+<path d="M210 121H213.4V110H315.31V121H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="315.31" cy="121" r="2.4" fill="#3987e5"/>
+<path d="M210 141H213.93V130H449.84V141H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="449.84" cy="141" r="2.4" fill="#3987e5"/>
+<path d="M210 161H214.12V150H246.63V161H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="246.63" cy="161" r="2.4" fill="#3987e5"/>
+<path d="M210 181H215.39V170H281.85V181H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="281.85" cy="181" r="2.4" fill="#3987e5"/>
+<path d="M210 201H215.55V190H587.59V201H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="587.59" cy="201" r="2.4" fill="#3987e5"/>
+<path d="M210 221H215.64V210H389.36V221H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="389.36" cy="221" r="2.4" fill="#3987e5"/>
+<path d="M210 241H215.79V230H268.8V241H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="268.8" cy="241" r="2.4" fill="#3987e5"/>
+<path d="M210 261H216.49V250H305.87V261H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="305.87" cy="261" r="2.4" fill="#3987e5"/>
+<path d="M210 281H216.7V270H261.3V281H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="261.3" cy="281" r="2.4" fill="#3987e5"/>
+<path d="M210 301H216.86V290H300.61V301H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="300.61" cy="301" r="2.4" fill="#3987e5"/>
+<path d="M210 321H217.72V310H246.43V321H746" stroke="#f0f6fc" stroke-width="1.6" fill="none"/>
+<circle cx="246.43" cy="321" r="3.6" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.4"/>
+<path d="M210 341H217.72V330H219.05V341H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="219.05" cy="341" r="2.4" fill="#3987e5"/>
+<path d="M210 361H217.72V350H523.58V361H746" stroke="#f0f6fc" stroke-width="1.6" fill="none"/>
+<circle cx="523.58" cy="361" r="3.6" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.4"/>
+<path d="M210 381H220.57V370H228.14V381H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="228.14" cy="381" r="2.4" fill="#3987e5"/>
+<path d="M210 401H220.76V390H229.55V401H746" stroke="#f0f6fc" stroke-width="1.6" fill="none"/>
+<circle cx="229.55" cy="401" r="3.6" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.4"/>
+<path d="M210 421H221.63V410H237.66V421H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="237.66" cy="421" r="2.4" fill="#3987e5"/>
+<path d="M210 441H228.23V430H259.19V441H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="259.19" cy="441" r="2.4" fill="#3987e5"/>
+<path d="M210 461H228.33V450H317.73V461H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="317.73" cy="461" r="2.4" fill="#3987e5"/>
+<path d="M210 481H228.33V470H252.85V481H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="252.85" cy="481" r="2.4" fill="#3987e5"/>
+<path d="M210 501H229.24V490H634.77V501H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="634.77" cy="501" r="2.4" fill="#3987e5"/>
+<path d="M210 521H230.4V510H526.3V521H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="526.3" cy="521" r="2.4" fill="#3987e5"/>
+<path d="M210 541H230.96V530H535.22V541H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="535.22" cy="541" r="2.4" fill="#3987e5"/>
+<path d="M210 561H231.25V550H384.21V561H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="384.21" cy="561" r="2.4" fill="#3987e5"/>
+<path d="M210 581H231.42V570H382.05V581H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="382.05" cy="581" r="2.4" fill="#3987e5"/>
+<path d="M210 601H231.61V590H451.13V601H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="451.13" cy="601" r="2.4" fill="#3987e5"/>
+<path d="M210 621H241.93V610H246.63V621H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="246.63" cy="621" r="2.4" fill="#3987e5"/>
+<path d="M210 641H241.98V630H308.92V641H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="308.92" cy="641" r="2.4" fill="#3987e5"/>
+<path d="M210 661H246.51V650H255.2V661H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="255.2" cy="661" r="2.4" fill="#3987e5"/>
+<path d="M210 681H246.51V670H316V681H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="316" cy="681" r="2.4" fill="#3987e5"/>
+<path d="M210 701H247.31V690H554.81V701H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="554.81" cy="701" r="2.4" fill="#3987e5"/>
+<path d="M210 721H247.73V710H315.97V721H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="315.97" cy="721" r="2.4" fill="#3987e5"/>
+<path d="M210 741H247.73V730H277.66V741H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="277.66" cy="741" r="2.4" fill="#3987e5"/>
+<path d="M210 761H248.25V750H344.9V761H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="344.9" cy="761" r="2.4" fill="#3987e5"/>
+<path d="M210 781H263V770H263.71V781H746" stroke="#f0f6fc" stroke-width="1.6" fill="none"/>
+<circle cx="263.71" cy="781" r="3.6" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.4"/>
+<path d="M210 801H263.03V790H553.92V801H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="553.92" cy="801" r="2.4" fill="#3987e5"/>
+<path d="M210 821H263.03V810H270.9V821H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="270.9" cy="821" r="2.4" fill="#3987e5"/>
+<path d="M210 841H263.12V830H483.87V841H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="483.87" cy="841" r="2.4" fill="#3987e5"/>
+<path d="M210 861H263.46V850H734.49V861H746" stroke="#3987e5" stroke-width="1.6" fill="none"/>
+<circle cx="734.49" cy="861" r="2.4" fill="#3987e5"/>
 <rect class="sw" x="210" y="74" width="536" height="792" fill="#0d1117"/>
 <path class="cu" d="M210 74V866" stroke="#3987e5" stroke-width="2"/>
-<path d="M244.36 74V874M292.46 74V874M340.56 74V874M388.67 74V874M436.77 74V874M484.87 74V874M532.97 74V874M581.08 74V874M629.18 74V874M677.28 74V874M725.38 74V874M746 74V874" stroke="#3d444d" stroke-opacity=".6"/>
-<path d="M745.1 74V874" stroke="#9198a1" stroke-dasharray="2 3"/>
+<path d="M243.92 74V874M291.42 74V874M338.91 74V874M386.41 74V874M433.9 74V874M481.39 74V874M528.89 74V874M576.38 74V874M623.87 74V874M671.37 74V874M718.86 74V874M746 74V874" stroke="#3d444d" stroke-opacity=".6"/>
+<path d="M745.6 74V874" stroke="#9198a1" stroke-dasharray="2 3"/>
 <text class="m hl s13" x="20" y="100">CH0 every report</text>
 <text class="m hl s13" x="20" y="121">promptfoo#11041</text>
 <text class="m hl e s13" x="810" y="121">360.5 h</text>
@@ -170,12 +170,12 @@
 <text class="m hl s13" x="20" y="861">MultimodalOCR#102</text>
 <text class="m hl e s13" x="810" y="861">1666.2 h</text>
 <text class="m" x="210" y="888">09-21</text>
-<text class="m" x="292.46" y="888">10-05</text>
-<text class="m" x="388.67" y="888">10-19</text>
-<text class="m" x="484.87" y="888">11-02</text>
-<text class="m" x="581.08" y="888">11-16</text>
-<text class="m" x="677.28" y="888">11-30</text>
-<path d="M210 905v14M297.67 905v14M210 912H297.67" stroke="#3987e5" fill="none"/>
-<text class="a" x="305.67" y="916">Δt median 306.2 h</text>
-<text class="m e" x="810" y="916">utc, weeks · dotted line: as of 12-09 20:52</text>
+<text class="m" x="291.42" y="888">10-05</text>
+<text class="m" x="386.41" y="888">10-19</text>
+<text class="m" x="481.39" y="888">11-02</text>
+<text class="m" x="576.38" y="888">11-16</text>
+<text class="m" x="671.37" y="888">11-30</text>
+<path d="M210 905v14M296.56 905v14M210 912H296.56" stroke="#3987e5" fill="none"/>
+<text class="a" x="304.56" y="916">Δt median 306.2 h</text>
+<text class="m e" x="810" y="916">utc, weeks · dotted line: as of 12-10 22:35</text>
 </svg>
