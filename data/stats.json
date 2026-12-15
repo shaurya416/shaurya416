@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-12T22:06Z",
+ "as_of": "2026-12-15T01:33Z",
  "account": {
   "login": "shaurya416",
   "user_id": 298017155
  },
  "queries": {
   "issues_total": 237,
-  "issues_open": 186,
-  "issues_closed": 51,
+  "issues_open": 185,
+  "issues_closed": 52,
   "prs_total": 33,
   "prs_merged": 4,
   "prs_open": 23,
@@ -16,9 +16,9 @@
  "exclusion_applied": true,
  "issues": {
   "total": 237,
-  "open": 186,
-  "closed": 51,
-  "closed_completed": 41,
+  "open": 185,
+  "closed": 52,
+  "closed_completed": 42,
   "closed_not_planned": 10,
   "distinct_repos": 228,
   "distinct_owner_accounts": 190,
@@ -40,12 +40,12 @@
    "2026-09-30": 38,
    "2026-10-01": 5
   },
-  "with_comments": 72
+  "with_comments": 73
  },
  "outcomes": {
-  "open": 186,
-  "closed": 51,
-  "fixed_by_merged_pr_from_someone_else": 34,
+  "open": 185,
+  "closed": 52,
+  "fixed_by_merged_pr_from_someone_else": 35,
   "fixed_by_his_own_merged_pr": 4,
   "closed_completed_without_a_fix_merged": 3,
   "closed_completed_without_a_fix": [
@@ -68,10 +68,10 @@
   ]
  },
  "fix_lag_hours_filed_to_merge": {
-  "n": 34,
+  "n": 35,
   "min": 4.7,
-  "median": 306.2,
-  "max": 1666.2
+  "median": 316.2,
+  "max": 1952.1
  },
  "prs": {
   "total": 33,
@@ -673,12 +673,28 @@
    "hours_issue_filed_to_merge": [
     1666.2
    ]
+  },
+  {
+   "repo": "Submitty/Submitty",
+   "pr": 13649,
+   "url": "https://github.com/Submitty/Submitty/pull/13649",
+   "pr_author": "HerambInamke",
+   "merged_at": "2026-12-14T22:06:22Z",
+   "cites_issues": [
+    13380
+   ],
+   "issue_closed_at": [
+    "2026-12-14T22:06:23Z"
+   ],
+   "hours_issue_filed_to_merge": [
+    1952.1
+   ]
   }
  ],
  "fixes_by_others_summary": {
-  "prs": 33,
-  "issues_fixed": 34,
-  "distinct_pr_authors": 31
+  "prs": 34,
+  "issues_fixed": 35,
+  "distinct_pr_authors": 32
  },
  "ecosystems": [
   {
