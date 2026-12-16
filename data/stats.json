@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-15T01:33Z",
+ "as_of": "2026-12-16T02:16Z",
  "account": {
   "login": "shaurya416",
   "user_id": 298017155
  },
  "queries": {
   "issues_total": 237,
-  "issues_open": 185,
-  "issues_closed": 52,
+  "issues_open": 184,
+  "issues_closed": 53,
   "prs_total": 33,
   "prs_merged": 4,
   "prs_open": 23,
@@ -16,9 +16,9 @@
  "exclusion_applied": true,
  "issues": {
   "total": 237,
-  "open": 185,
-  "closed": 52,
-  "closed_completed": 42,
+  "open": 184,
+  "closed": 53,
+  "closed_completed": 43,
   "closed_not_planned": 10,
   "distinct_repos": 228,
   "distinct_owner_accounts": 190,
@@ -40,15 +40,16 @@
    "2026-09-30": 38,
    "2026-10-01": 5
   },
-  "with_comments": 73
+  "with_comments": 74
  },
  "outcomes": {
-  "open": 185,
-  "closed": 52,
+  "open": 184,
+  "closed": 53,
   "fixed_by_merged_pr_from_someone_else": 35,
   "fixed_by_his_own_merged_pr": 4,
-  "closed_completed_without_a_fix_merged": 3,
+  "closed_completed_without_a_fix_merged": 4,
   "closed_completed_without_a_fix": [
+   "MMMU-Benchmark/MMMU#91",
    "NannyML/nannyml#454",
    "open-compass/VLMEvalKit#1705",
    "rafaelpadilla/review_object_detection_metrics#156"
