@@ -19,23 +19,23 @@ the habit: i read the code that decides whether an answer is right (eval harness
 
 <p>
 <picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 859px) and (prefers-color-scheme: dark)" srcset="assets/stats-narrow-dark.svg?v=a58880cb">
-<source media="(max-width: 600px), (min-width: 768px) and (max-width: 859px)" srcset="assets/stats-narrow-light.svg?v=6e17740d">
-<source media="(min-width: 601px) and (max-width: 767px) and (prefers-color-scheme: dark), (min-width: 860px) and (max-width: 1199px) and (prefers-color-scheme: dark)" srcset="assets/stats-mid-dark.svg?v=775a5562">
-<source media="(min-width: 601px) and (max-width: 767px), (min-width: 860px) and (max-width: 1199px)" srcset="assets/stats-mid-light.svg?v=bd11315e">
-<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=2fe595fe">
-<img alt="Since 2026-09-23: 237 issues filed in 228 repositories, 16 areas; 39 fixed by a merged pull request, 35 by other people and 4 by me; median 316.2 hours from filing to the merged pull request, over 35 fixes by others; 33 pull requests to other people&#x27;s repositories, 4 merged and 23 open." src="assets/stats-light.svg?v=19dccc7d" width="100%">
+<source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 859px) and (prefers-color-scheme: dark)" srcset="assets/stats-narrow-dark.svg?v=b4c6f3dc">
+<source media="(max-width: 600px), (min-width: 768px) and (max-width: 859px)" srcset="assets/stats-narrow-light.svg?v=5b215746">
+<source media="(min-width: 601px) and (max-width: 767px) and (prefers-color-scheme: dark), (min-width: 860px) and (max-width: 1199px) and (prefers-color-scheme: dark)" srcset="assets/stats-mid-dark.svg?v=c3d25bac">
+<source media="(min-width: 601px) and (max-width: 767px), (min-width: 860px) and (max-width: 1199px)" srcset="assets/stats-mid-light.svg?v=7535a973">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=29cf0a31">
+<img alt="Since 2026-09-23: 236 issues filed in 227 repositories, 16 areas; 39 fixed by a merged pull request, 35 by other people and 4 by me; median 316.2 hours from filing to the merged pull request, over 35 fixes by others; 33 pull requests to other people&#x27;s repositories, 4 merged and 23 open." src="assets/stats-light.svg?v=c5505c70" width="100%">
 </picture>
 </p>
 
 <p>
 <picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 859px) and (prefers-color-scheme: dark)" srcset="assets/constellation-narrow-dark.svg?v=dc486c2c">
-<source media="(max-width: 600px), (min-width: 768px) and (max-width: 859px)" srcset="assets/constellation-narrow-light.svg?v=be80ec54">
-<source media="(min-width: 601px) and (max-width: 767px) and (prefers-color-scheme: dark), (min-width: 860px) and (max-width: 1199px) and (prefers-color-scheme: dark)" srcset="assets/constellation-mid-dark.svg?v=306db44e">
-<source media="(min-width: 601px) and (max-width: 767px), (min-width: 860px) and (max-width: 1199px)" srcset="assets/constellation-mid-light.svg?v=b6e8f3ef">
-<source media="(prefers-color-scheme: dark)" srcset="assets/constellation-dark.svg?v=0661da8b">
-<img alt="237 issues drawn as stars in 16 clusters, one per area: eval harnesses 42, judges &amp; RAG 29, agent evals 21, RL rewards 21, metric libs 20, eval platforms 19, fairness &amp; UQ 17, code &amp; math 13, data pipelines 12, safety 12, autograders 8, forecasting 8, retrieval 7, explainability 4, speech &amp; audio 3, other 1. Lit: 39 fixed by a merged pull request, 35 by other people and 4 by me (ringed). Rings: 15 closed without a fix. Dots: 183 open. 228 repositories in 16 areas." src="assets/constellation-light.svg?v=dde3a1f2" width="100%">
+<source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 859px) and (prefers-color-scheme: dark)" srcset="assets/constellation-narrow-dark.svg?v=a663008e">
+<source media="(max-width: 600px), (min-width: 768px) and (max-width: 859px)" srcset="assets/constellation-narrow-light.svg?v=fd07c383">
+<source media="(min-width: 601px) and (max-width: 767px) and (prefers-color-scheme: dark), (min-width: 860px) and (max-width: 1199px) and (prefers-color-scheme: dark)" srcset="assets/constellation-mid-dark.svg?v=fa74787e">
+<source media="(min-width: 601px) and (max-width: 767px), (min-width: 860px) and (max-width: 1199px)" srcset="assets/constellation-mid-light.svg?v=d8c02868">
+<source media="(prefers-color-scheme: dark)" srcset="assets/constellation-dark.svg?v=77938b1b">
+<img alt="236 issues drawn as stars in 16 clusters, one per area: eval harnesses 42, judges &amp; RAG 29, agent evals 21, RL rewards 21, metric libs 20, eval platforms 19, fairness &amp; UQ 17, code &amp; math 12, data pipelines 12, safety 12, autograders 8, forecasting 8, retrieval 7, explainability 4, speech &amp; audio 3, other 1. Lit: 39 fixed by a merged pull request, 35 by other people and 4 by me (ringed). Rings: 15 closed without a fix. Dots: 182 open. 227 repositories in 16 areas." src="assets/constellation-light.svg?v=632abb2a" width="100%">
 </picture>
 </p>
 
@@ -54,19 +54,19 @@ one example, small enough to read: scoreprobe on a two-line grader, before and a
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/filed-dark.svg?v=3826b660">
-<source media="(prefers-color-scheme: light)" srcset="assets/filed-light.svg?v=947de828">
-<img alt="Issues filed per week in UTC, 2026-09-23 to 2027-01-01: 179 58 0 0 0 0 0 0 0 0 0 0 0 0 0. 237 filed, 39 fixed by a merged PR." src="assets/filed-light.svg?v=947de828" width="380">
+<source media="(prefers-color-scheme: dark)" srcset="assets/filed-dark.svg?v=73230c07">
+<source media="(prefers-color-scheme: light)" srcset="assets/filed-light.svg?v=a66cc610">
+<img alt="Issues filed per week in UTC, 2026-09-23 to 2027-01-02: 178 58 0 0 0 0 0 0 0 0 0 0 0 0 0. 236 filed, 39 fixed by a merged PR." src="assets/filed-light.svg?v=a66cc610" width="380">
 </picture>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/outcome-dark.svg?v=d928a2d8">
-<source media="(prefers-color-scheme: light)" srcset="assets/outcome-light.svg?v=fa9307c2">
-<img alt="State of each of the 237 issues: fixed by someone else&#x27;s PR 35, by own PR 4, closed without a merged PR 15, open 183. Median 316.2 hours from report to a merged fix by someone else." src="assets/outcome-light.svg?v=fa9307c2" width="380">
+<source media="(prefers-color-scheme: dark)" srcset="assets/outcome-dark.svg?v=d2908959">
+<source media="(prefers-color-scheme: light)" srcset="assets/outcome-light.svg?v=aee0803a">
+<img alt="State of each of the 236 issues: fixed by someone else&#x27;s PR 35, by own PR 4, closed without a merged PR 15, open 182. Median 316.2 hours from report to a merged fix by someone else." src="assets/outcome-light.svg?v=aee0803a" width="380">
 </picture>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/areas-dark.svg?v=605fb3ac">
-<source media="(prefers-color-scheme: light)" srcset="assets/areas-light.svg?v=b8aee12c">
-<img alt="237 issues across 228 repositories in 16 areas; largest: eval harnesses &amp; benchmarks, 42." src="assets/areas-light.svg?v=b8aee12c" width="380">
+<source media="(prefers-color-scheme: dark)" srcset="assets/areas-dark.svg?v=517adbae">
+<source media="(prefers-color-scheme: light)" srcset="assets/areas-light.svg?v=2e77f0d8">
+<img alt="236 issues across 227 repositories in 16 areas; largest: eval harnesses &amp; benchmarks, 42." src="assets/areas-light.svg?v=2e77f0d8" width="380">
 </picture>
 </p>
 
@@ -91,12 +91,12 @@ eight of the fixes share one defect: a missing, empty or undefined result counte
 
 <p>
 <picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 859px) and (prefers-color-scheme: dark)" srcset="assets/analyzer-narrow-dark.svg?v=5b996a20">
-<source media="(max-width: 600px), (min-width: 768px) and (max-width: 859px)" srcset="assets/analyzer-narrow-light.svg?v=c245dd11">
-<source media="(min-width: 601px) and (max-width: 767px) and (prefers-color-scheme: dark), (min-width: 860px) and (max-width: 1199px) and (prefers-color-scheme: dark)" srcset="assets/analyzer-mid-dark.svg?v=164b4e96">
-<source media="(min-width: 601px) and (max-width: 767px), (min-width: 860px) and (max-width: 1199px)" srcset="assets/analyzer-mid-light.svg?v=ca7194cd">
-<source media="(prefers-color-scheme: dark)" srcset="assets/analyzer-dark.svg?v=8b7e8f78">
-<img alt="Report to fix, drawn as a logic analyzer. Top channel: one edge per issue filed, 237 in all; filed per week: week of 09-21 179, week of 09-28 58, week of 10-05 0, week of 10-12 0, week of 10-19 0, week of 10-26 0, week of 11-02 0, week of 11-09 0, week of 11-16 0, week of 11-23 0, week of 11-30 0, week of 12-07 0, week of 12-14 0, week of 12-21 0, week of 12-28 0. Below, one channel per fixed issue (39), high from the report until the merged pull request that closed it: promptfoo#11041 360.5 h, giskard-oss#2840 834.5 h, evalscope#1774 115.0 h, lmms-eval#1546 235.1 h, BrowserGym#404 1316.0 h, OSWorld#597 614.5 h, kaggle-benchmarks#217 187.5 h, Curator#2443 316.2 h, opik#8519 157.7 h, trl#7364 296.2 h, data-juicer#1077 101.5 h, EasyEdit#716 4.7 h, open-instruct#1915 1081.9 h, PrairieLearn#15852 26.8 h, otter-grader#1020 31.1 h, Submitty#13380 1952.1 h, AReaL#1757 56.7 h, trulens#2823 109.5 h, agenta#7149 316.2 h, AutoRAG#1707 86.7 h, torchmetrics#3516 1434.5 h, detoxify#135 1046.7 h, LettuceDetect#117 1076.3 h, agentic_security#350 541.1 h, ai-gateway#447 532.8 h, verifywise#4783 776.5 h, evalscope#1783 16.6 h, MAPIE#993 236.8 h, mlxtend#1202 30.8 h, shapash#777 245.8 h, pyod#760 1087.7 h, darts#3221 241.4 h, utilsforecast#285 105.9 h, aeon#3880 341.9 h, ir_measures#83 2.5 h, tslearn#740 1029.0 h, statsforecast#1247 27.9 h, rouge#77 780.9 h, MultimodalOCR#102 1666.2 h. Four are mine: data-juicer#1077 101.5 h, open-instruct#1915 1081.9 h, otter-grader#1020 31.1 h, ir_measures#83 2.5 h. Median wait for fixes by others: 316.2 h. As of 01-01 14:55 utc." src="assets/analyzer-light.svg?v=5763b98c" width="100%">
+<source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 859px) and (prefers-color-scheme: dark)" srcset="assets/analyzer-narrow-dark.svg?v=571a6afc">
+<source media="(max-width: 600px), (min-width: 768px) and (max-width: 859px)" srcset="assets/analyzer-narrow-light.svg?v=687fce76">
+<source media="(min-width: 601px) and (max-width: 767px) and (prefers-color-scheme: dark), (min-width: 860px) and (max-width: 1199px) and (prefers-color-scheme: dark)" srcset="assets/analyzer-mid-dark.svg?v=3df60cf9">
+<source media="(min-width: 601px) and (max-width: 767px), (min-width: 860px) and (max-width: 1199px)" srcset="assets/analyzer-mid-light.svg?v=890135b2">
+<source media="(prefers-color-scheme: dark)" srcset="assets/analyzer-dark.svg?v=e49dd89d">
+<img alt="Report to fix, drawn as a logic analyzer. Top channel: one edge per issue filed, 236 in all; filed per week: week of 09-21 178, week of 09-28 58, week of 10-05 0, week of 10-12 0, week of 10-19 0, week of 10-26 0, week of 11-02 0, week of 11-09 0, week of 11-16 0, week of 11-23 0, week of 11-30 0, week of 12-07 0, week of 12-14 0, week of 12-21 0, week of 12-28 0. Below, one channel per fixed issue (39), high from the report until the merged pull request that closed it: promptfoo#11041 360.5 h, giskard-oss#2840 834.5 h, evalscope#1774 115.0 h, lmms-eval#1546 235.1 h, BrowserGym#404 1316.0 h, OSWorld#597 614.5 h, kaggle-benchmarks#217 187.5 h, Curator#2443 316.2 h, opik#8519 157.7 h, trl#7364 296.2 h, data-juicer#1077 101.5 h, EasyEdit#716 4.7 h, open-instruct#1915 1081.9 h, PrairieLearn#15852 26.8 h, otter-grader#1020 31.1 h, Submitty#13380 1952.1 h, AReaL#1757 56.7 h, trulens#2823 109.5 h, agenta#7149 316.2 h, AutoRAG#1707 86.7 h, torchmetrics#3516 1434.5 h, detoxify#135 1046.7 h, LettuceDetect#117 1076.3 h, agentic_security#350 541.1 h, ai-gateway#447 532.8 h, verifywise#4783 776.5 h, evalscope#1783 16.6 h, MAPIE#993 236.8 h, mlxtend#1202 30.8 h, shapash#777 245.8 h, pyod#760 1087.7 h, darts#3221 241.4 h, utilsforecast#285 105.9 h, aeon#3880 341.9 h, ir_measures#83 2.5 h, tslearn#740 1029.0 h, statsforecast#1247 27.9 h, rouge#77 780.9 h, MultimodalOCR#102 1666.2 h. Four are mine: data-juicer#1077 101.5 h, open-instruct#1915 1081.9 h, otter-grader#1020 31.1 h, ir_measures#83 2.5 h. Median wait for fixes by others: 316.2 h. As of 01-02 13:38 utc." src="assets/analyzer-light.svg?v=10c29478" width="100%">
 </picture>
 </p>
 
@@ -145,9 +145,9 @@ eight of the fixes share one defect: a missing, empty or undefined result counte
 
 <p>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=7ebc0aba">
-<source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=764cfb65">
-<img alt="237 dots, one per issue in the order filed; the 39 fixed by a merged pull request are lit." src="assets/divider-light.svg?v=764cfb65" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=6d362f9f">
+<source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=d2543734">
+<img alt="236 dots, one per issue in the order filed; the 39 fixed by a merged pull request are lit." src="assets/divider-light.svg?v=d2543734" width="100%">
 </picture>
 </p>
 
@@ -173,9 +173,9 @@ one line per world i've wandered into.
 
 <p>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=7ebc0aba">
-<source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=764cfb65">
-<img alt="237 dots, one per issue in the order filed; the 39 fixed by a merged pull request are lit." src="assets/divider-light.svg?v=764cfb65" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=6d362f9f">
+<source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=d2543734">
+<img alt="236 dots, one per issue in the order filed; the 39 fixed by a merged pull request are lit." src="assets/divider-light.svg?v=d2543734" width="100%">
 </picture>
 </p>
 
@@ -198,16 +198,16 @@ small python tools, each about one thing that quietly goes wrong. none is public
 
 <p>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/3d-dark.svg?v=b8084179">
-<source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/3d-light.svg?v=a1ac0034">
-<img alt="A 3D contribution calendar for the past year, drawn by a GitHub Action from the public profile calendar, with a radar of commits, issues, pull requests, reviews and repositories and a language chart. On a phone it is a picture of the calendar&#x27;s shape; its small labels are not meant to be read there. Its totals are the calendar&#x27;s own." src="profile-3d-contrib/3d-light.svg?v=a1ac0034" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/3d-dark.svg?v=f1e8cc26">
+<source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/3d-light.svg?v=d9a06e25">
+<img alt="A 3D contribution calendar for the past year, drawn by a GitHub Action from the public profile calendar, with a radar of commits, issues, pull requests, reviews and repositories and a language chart. On a phone it is a picture of the calendar&#x27;s shape; its small labels are not meant to be read there. Its totals are the calendar&#x27;s own." src="profile-3d-contrib/3d-light.svg?v=d9a06e25" width="100%">
 </picture>
 </p>
 <p>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/contrib/snake-dark.svg?v=52462dff">
-<source media="(prefers-color-scheme: light)" srcset="assets/contrib/snake-light.svg?v=2ed56067">
-<img alt="A snake eats the public profile calendar of the past year, once, and leaves the grid as it found it." src="assets/contrib/snake-light.svg?v=2ed56067" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="assets/contrib/snake-dark.svg?v=c9e530ac">
+<source media="(prefers-color-scheme: light)" srcset="assets/contrib/snake-light.svg?v=171dbd9a">
+<img alt="A snake eats the public profile calendar of the past year, once, and leaves the grid as it found it." src="assets/contrib/snake-light.svg?v=171dbd9a" width="100%">
 </picture>
 </p>
 
@@ -216,11 +216,11 @@ small python tools, each about one thing that quietly goes wrong. none is public
 <details>
 <summary>method</summary>
 
-- counts are `total_count` from GitHub search at 2027-01-01 14:55 utc: `author:shaurya416 is:public is:issue` (237: 183 open, 54 closed) and `author:shaurya416 is:public is:pr` (33: 4 merged, 23 open, 6 closed unmerged; 33 to other people's repositories), excluding the owner's own organisations.
+- counts are `total_count` from GitHub search at 2027-01-02 13:38 utc: `author:shaurya416 is:public is:issue` (236: 182 open, 54 closed) and `author:shaurya416 is:public is:pr` (33: 4 merged, 23 open, 6 closed unmerged; 33 to other people's repositories), excluding the owner's own organisations.
 - fixed means the issue is closed and a pull request in its repository that references it was merged before it closed; an issue closed as not planned never counts. all 54 closed issues were traced: 39 fixed, 15 closed without a merged pull request. the 34 pull requests by others come from 32 people.
 - an open issue whose fix did not close it is not counted, so fixed is a lower bound.
 - hours run from the issue being filed to the pull request merging.
-- areas: 227 of the 228 repositories are put in one of 16 areas by hand, 1 newer ones by a keyword rule until they are. that, the four kinds of code the side-quest sentence names, the sentence above the defect table and its one line per row are the hand-written inputs to the side quest.
+- areas: 226 of the 227 repositories are put in one of 16 areas by hand, 1 newer ones by a keyword rule until they are. that, the four kinds of code the side-quest sentence names, the sentence above the defect table and its one line per row are the hand-written inputs to the side quest.
 - the scoreprobe panel is a captured run of scoreprobe on the code it shows. its first public release is pending; with its source, `python3 build.py capture-probe --scoreprobe-src PATH` reruns the panel.
 - weeks start on monday, utc. a week with nothing is drawn as a mark, not left blank.
 - regenerate (python 3.12 or newer): `python3 build.py fetch` reads the api (it needs `GITHUB_TOKEN`), then `python3 build.py` renders. same input, same bytes.
@@ -231,4 +231,4 @@ small python tools, each about one thing that quietly goes wrong. none is public
 
 </details>
 
-<sub>side-quest numbers: github api, as of 2027-01-01 14:55 utc.</sub>
+<sub>side-quest numbers: github api, as of 2027-01-02 13:38 utc.</sub>

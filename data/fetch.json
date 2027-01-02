@@ -1,14 +1,14 @@
 {
- "as_of": "2027-01-01T14:55Z",
- "checked": "2027-01-01",
+ "as_of": "2027-01-02T13:38Z",
+ "checked": "2027-01-02",
  "account": {
   "login": "shaurya416",
   "user_id": 298017155
  },
  "exclusion_applied": true,
  "counts": {
-  "issues_total": 237,
-  "issues_open": 183,
+  "issues_total": 236,
+  "issues_open": 182,
   "issues_closed": 54,
   "prs_total": 33,
   "prs_merged": 4,

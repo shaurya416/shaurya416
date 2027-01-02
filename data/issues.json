@@ -3008,19 +3008,6 @@
   ]
  },
  {
-  "repo": "evalplus/evalplus",
-  "owner": "evalplus",
-  "number": 320,
-  "title": "atol is rebound inside the per-input loop of unsafe_execute, so a float expected output arms rtol=1e-7 tolerance for every later integer output of the same task (order-dependent verdicts on MBPP+/HumanEval+)",
-  "state": "open",
-  "state_reason": null,
-  "created_at": "2026-09-23T19:04:59Z",
-  "closed_at": null,
-  "comments": 0,
-  "url": "https://github.com/evalplus/evalplus/issues/320",
-  "merged_prs": null
- },
- {
   "repo": "tatsu-lab/alpaca_eval",
   "owner": "tatsu-lab",
   "number": 475,
